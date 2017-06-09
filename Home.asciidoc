@@ -1,5 +1,12 @@
 # 가상 화폐 거래소 구현 Example
 
+## 사전 스터디
+* Angular JS
+. x3school
+
+*Django
+. Django로 배우는 쉽고 빠른 웹개발 파이썬 웹프로그래밍
+
 
 ## Front Web 꾸미기
 

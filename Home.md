@@ -1,6 +1,5 @@
 # 가상 화폐 거래소 구현 Example
 
-***
 
 ## Front Web 꾸미기
 

@@ -6,6 +6,7 @@
 
 * Django
 . Django로 배우는 쉽고 빠른 웹개발 파이썬 웹프로그래밍
+. 왕초보를 위한 파이썬 : https://wikidocs.net/56
 
 
 ## Front Web 꾸미기

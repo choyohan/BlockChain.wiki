@@ -11,6 +11,9 @@
 . 왕초보를 위한 파이썬 : https://wikidocs.net/56
 . Print 문 : https://pythonadventures.wordpress.com/2010/10/01/print-in-python2/
 
+* 추천사이트
+. https://www.codecademy.com/
+
 
 
 ## Front Web 꾸미기

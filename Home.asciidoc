@@ -14,6 +14,9 @@
 * JavaScript
 . 강좌1 : http://unikys.tistory.com/295
 
+* JIRA 스터디
+. 조대협 블로그 : http://bcho.tistory.com/826
+
 * 추천사이트
 . https://www.codecademy.com/
 
